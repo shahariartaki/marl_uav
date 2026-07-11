@@ -1,0 +1,9 @@
+# MARL UAV Swarm Control — Requirements
+# Zero deep learning framework dependencies!
+
+numpy>=1.24.0
+matplotlib>=3.7.0
+
+# Optional — only needed for analysis scripts
+# scipy>=1.11.0   # for statistical significance tests (Wilcoxon)
+# pandas>=2.0.0   # for results CSV export
